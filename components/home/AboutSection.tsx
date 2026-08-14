@@ -60,7 +60,7 @@ export function AboutSection() {
       <div className="pointer-events-none absolute -right-40 bottom-0 h-[500px] w-[500px] rounded-full bg-[#C89B3C]/10 blur-3xl" />
 
       <Container className="relative z-10 max-w-[1540px]">
-        <div className="grid items-center gap-14 xl:grid-cols-[minmax(0,680px)_1fr]">
+        <div className="grid items-center gap-10 md:gap-14 xl:grid-cols-[minmax(0,680px)_1fr]">
 
           {/* IMAGE */}
           <motion.div
@@ -70,63 +70,65 @@ export function AboutSection() {
             viewport={{ once: true }}
             className="relative mx-auto w-full max-w-[680px]"
           >
-            <div className="relative rounded-[36px] bg-white p-6 shadow-[0_30px_80px_rgba(0,0,0,.12)]">
+            <div className="relative rounded-[28px] bg-white p-3 shadow-[0_30px_80px_rgba(0,0,0,.12)] sm:p-5 md:rounded-[36px] md:p-6">
 
-              <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] bg-gradient-to-br from-[#FAF7F2] via-[#F3ECE0] to-[#E9DAC1]">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-[22px] bg-gradient-to-br from-[#FAF7F2] via-[#F3ECE0] to-[#E9DAC1] md:rounded-[28px]">
 
                 <Image
                   src="https://res.cloudinary.com/pnvdzj9w/image/upload/f_auto,q_auto/v1785164298/ProfileBU0_jr73l6.png"
                   alt="Premium handcrafted wooden door by Mata Mauli Industries"
                   fill
                   sizes="(max-width:768px)100vw,(max-width:1200px)60vw,680px"
-                  className="object-contain p-4"
+                  className="object-contain p-2 sm:p-4"
                 />
               </div>
 
-              {/* Rating Card */}
-              <motion.div
-                variants={fadeLeft}
-                initial="hidden"
-                whileInView="show"
-                viewport={{ once: true }}
-                className="absolute left-4 top-4 rounded-2xl border border-[#E7DBC7] bg-white/90 p-5 shadow-xl backdrop-blur-lg md:left-0 md:top-8 md:-translate-x-8"
-              >
-                <div className="flex gap-1 text-[#C89B3C]">
-                  {stars.map((_, index) => (
-                    <Star
-                      key={index}
-                      size={16}
-                      fill="currentColor"
-                      aria-hidden="true"
-                    />
-                  ))}
-                </div>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2 md:contents">
+                {/* Rating Card */}
+                <motion.div
+                  variants={fadeLeft}
+                  initial="hidden"
+                  whileInView="show"
+                  viewport={{ once: true }}
+                  className="static rounded-2xl border border-[#E7DBC7] bg-white/90 p-4 shadow-xl backdrop-blur-lg md:absolute md:left-0 md:top-8 md:-translate-x-8 md:p-5"
+                >
+                  <div className="flex gap-1 text-[#C89B3C]">
+                    {stars.map((_, index) => (
+                      <Star
+                        key={index}
+                        size={16}
+                        fill="currentColor"
+                        aria-hidden="true"
+                      />
+                    ))}
+                  </div>
 
-                <p className="mt-4 text-sm leading-6 text-gray-600">
-                  Trusted by <strong>1000+</strong>
-                  <br />
-                  luxury homes across India.
-                </p>
-              </motion.div>
+                  <p className="mt-3 text-sm leading-6 text-gray-600 md:mt-4">
+                    Trusted by <strong>1000+</strong>
+                    <br />
+                    luxury homes across India.
+                  </p>
+                </motion.div>
 
-              {/* Experience Card */}
-              <motion.div
-                variants={fadeBottom}
-                initial="hidden"
-                whileInView="show"
-                viewport={{ once: true }}
-                className="absolute bottom-4 right-4 rounded-[28px] border border-[#E7DBC7] bg-white/90 px-8 py-8 shadow-xl backdrop-blur-lg md:right-0 md:translate-x-8 md:translate-y-8"
-              >
-                <p className="font-serif text-6xl font-light text-[#C89B3C]">
-                  25+
-                </p>
+                {/* Experience Card */}
+                <motion.div
+                  variants={fadeBottom}
+                  initial="hidden"
+                  whileInView="show"
+                  viewport={{ once: true }}
+                  className="static rounded-[22px] border border-[#E7DBC7] bg-white/90 px-5 py-4 shadow-xl backdrop-blur-lg md:absolute md:bottom-4 md:right-0 md:translate-x-8 md:translate-y-8 md:rounded-[28px] md:px-8 md:py-8"
+                >
+                  <p className="font-serif text-4xl font-light text-[#C89B3C] md:text-6xl">
+                    25+
+                  </p>
 
-                <p className="mt-4 text-xs uppercase tracking-[0.25em] text-gray-500">
-                  Years of
-                  <br />
-                  Craftsmanship
-                </p>
-              </motion.div>
+                  <p className="mt-3 text-xs uppercase tracking-[0.16em] text-gray-500 md:mt-4 md:tracking-[0.25em]">
+                    Years of
+                    <br />
+                    Craftsmanship
+                  </p>
+                </motion.div>
+              </div>
 
             </div>
           </motion.div>
@@ -143,16 +145,16 @@ export function AboutSection() {
               OUR LEGACY
             </span>
 
-            <h2 className="mt-6 font-serif text-4xl leading-tight text-[#1B1B1B] md:text-5xl lg:text-6xl">
+            <h2 className="mt-5 font-serif text-3xl leading-tight text-[#1B1B1B] sm:text-4xl md:mt-6 md:text-5xl lg:text-6xl">
               Handcrafted in Nashik.
               <span className="mt-3 block italic text-[#C89B3C]">
                 Loved across India.
               </span>
             </h2>
 
-            <div className="mt-10 h-px w-36 bg-[#D7BE8E]" />
+            <div className="mt-7 h-px w-28 bg-[#D7BE8E] md:mt-10 md:w-36" />
 
-            <p className="mt-10 text-lg leading-9 text-[#5F5F5F]">
+            <p className="mt-7 text-base leading-8 text-[#5F5F5F] md:mt-10 md:text-lg md:leading-9">
               Founded by{" "}
               <strong className="text-[#1B1B1B]">
                 Shri Ramesh Dhadawad
@@ -164,14 +166,14 @@ export function AboutSection() {
               durability, and unmatched craftsmanship.
             </p>
 
-            <p className="mt-8 text-lg leading-9 text-[#5F5F5F]">
+            <p className="mt-6 text-base leading-8 text-[#5F5F5F] md:mt-8 md:text-lg md:leading-9">
               Every Mata Mauli door is crafted from carefully selected timber,
               precision joinery, and premium hardware. Our doors are designed
               not just for today - but for generations to come.
             </p>
 
             {/* Stats */}
-            <div className="mt-16 grid grid-cols-2 gap-5 md:grid-cols-4">
+            <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-5 md:mt-16 md:grid-cols-4">
 
               {stats.map((item) => (
                 <motion.div
@@ -183,13 +185,13 @@ export function AboutSection() {
                   transition={{
                     duration: .25,
                   }}
-                  className="rounded-2xl border border-[#E8DED0] bg-white p-6 shadow-sm hover:shadow-xl"
+                  className="min-w-0 rounded-2xl border border-[#E8DED0] bg-white p-4 shadow-sm hover:shadow-xl sm:p-5 md:p-6"
                 >
-                  <p className="font-serif text-4xl text-[#1B1B1B]">
+                  <p className="font-serif text-3xl text-[#1B1B1B] md:text-4xl">
                     {item.value}
                   </p>
 
-                  <p className="mt-3 text-xs uppercase tracking-[0.22em] text-gray-500">
+                  <p className="mt-3 text-[0.65rem] uppercase leading-4 tracking-[0.14em] text-gray-500 sm:text-xs sm:tracking-[0.18em] md:tracking-[0.22em]">
                     {item.label}
                   </p>
                 </motion.div>
@@ -198,11 +200,11 @@ export function AboutSection() {
             </div>
 
             {/* Button */}
-            <div className="mt-16">
+            <div className="mt-10 md:mt-16">
 
               <Button
                 href="/#collection"
-                className="group h-16 bg-[#C89B3C] px-10 text-[#1B1B1B] shadow-lg hover:bg-[#B8892D] hover:text-white"
+                className="group h-14 w-full bg-[#C89B3C] px-8 text-[#1B1B1B] shadow-lg hover:bg-[#B8892D] hover:text-white sm:w-auto md:h-16 md:px-10"
               >
                 View Collection
 
