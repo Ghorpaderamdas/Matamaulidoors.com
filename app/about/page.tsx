@@ -123,7 +123,7 @@ export default function AboutPage() {
               >
                 Handcrafted in Nashik.
                 <span className="mt-1 block italic font-normal text-[#C89B3C]">
-                  Loved across India.
+                Trusted across India.
                 </span>
               </motion.h1>
 
